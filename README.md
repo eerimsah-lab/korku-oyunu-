@@ -32,6 +32,22 @@ Tarayıcıda çalışan, tek dosyalık korku oyunu. HTML5 Canvas + Vanilla JS il
 - **Notları (N)** oku; hikâyenin parçaları onlarda.
 - **Beyaz yüzlüye** değersen ölürsün. Yaklaştığında kalp sesi duyarsın.
 
+## Android uygulaması (APK)
+
+Native Android uygulaması da var: `android/` klasöründe Java kaynak kodu.
+
+- **İndirip oynamak:** Repo sayfasında **Releases → v1.0 → KARANLIK-EV-v1.apk** dosyasını telefonuna indir, aç ve **Yükle** de. (Bilinmeyen kaynaklardan yüklemeye izin vermen gerekebilir.)
+- **Kontroller (dokunmatik):**
+  - Sol yarım: hareket çubuğu (yukarı = ileri; uçta = koş)
+  - Sağ yarım: sağa/sola sürükle = bakış
+  - Sağ üst buton: fener aç/kapat
+  - Sol üst buton: duraklat
+  - Not/ölüm/kat geçiş ekranlarında dokunarak devam
+- Telefonu **yan yatır** (landscape).
+- Android 5.0 (API 21) ve üzeri.
+
+Kaynak koddan yeniden derlemek için `android/build.sh` (JAVA_HOME ve ANDROID_SDK tanımlı olmalı).
+
 ## Teknoloji
 
 Tek dosyada (`index.html`):
